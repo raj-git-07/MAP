@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>India Map & Flag Learning</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f7fb;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff9933, #ffffff, #138808);
+      padding: 25px;
+      text-align: center;
+      border-bottom: 5px solid #000080;
+    }
+
+    header h1 {
+      color: #000080;
+      font-size: 38px;
+    }
+
+    nav {
+      background: #000080;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff9933;
+    }
+
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+      url("https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg");
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff9933;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px 8%;
+    }
+
+    .title {
+      text-align: center;
+      color: #000080;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 10px 25px rgba(0,0,0,.1);
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .flag-box {
+      max-width: 600px;
+      margin: auto;
+      border: 3px solid #222;
+      box-shadow: 0 10px 25px rgba(0,0,0,.2);
+    }
+
+    .saffron, .white, .green {
+      height: 90px;
+    }
+
+    .saffron {
+      background: #ff9933;
+    }
+
+    .white {
+      background: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .green {
+      background: #138808;
+    }
+
+    .chakra {
+      width: 75px;
+      height: 75px;
+      border: 4px solid #000080;
+      border-radius: 50%;
+      position: relative;
+    }
+
+    .chakra::before {
+      content: "☸";
+      position: absolute;
+      font-size: 60px;
+      color: #000080;
+      top: -13px;
+      left: 5px;
+    }
+
+    .map-box {
+      text-align: center;
+    }
+
+    .india-map {
+      font-size: 160px;
+      color: #138808;
+    }
+
+    .timeline {
+      border-left: 5px solid #ff9933;
+      padding-left: 25px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .timeline div {
+      background: white;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 18px rgba(0,0,0,.1);
+    }
+
+    .quiz {
+      background: #eaf1ff;
+      border-radius: 20px;
+    }
+
+    details {
+      background: white;
+      margin: 15px 0;
+      padding: 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(0,0,0,.08);
+    }
+
+    summary {
+      font-weight: bold;
+      color: #000080;
+    }
+
+    footer {
+      background: #000080;
+      color: white;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ff9933;
+      padding: 6px 12px;
+      border-radius: 20px;
+      color: white;
+      margin: 5px;
+    }
+
+    @media(max-width: 600px) {
+      header h1 {
+        font-size: 26px;
+      }
+      .hero h2 {
+        font-size: 30px;
+      }
+      .india-map {
+        font-size: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🇮🇳 Learn Indian Map & National Flag</h1>
+  <p>Simple to Advanced Educational Website</p>
+</header>
+
+<nav>
+  <a href="#flag">Flag</a>
+  <a href="#map">Map</a>
+  <a href="#symbols">Symbols</a>
+  <a href="#facts">Facts</a>
+  <a href="#quiz">Quiz</a>
+</nav>
+
+<div class="hero">
+  <h2>Understand India with Pride</h2>
+  <p>Learn the meaning of the Indian flag, map, states, union territories and national values.</p>
+  <a href="#flag" class="btn">Start Learning</a>
+</div>
+
+<section id="flag">
+  <h2 class="title">Indian National Flag</h2>
+
+  <div class="flag-box">
+    <div class="saffron"></div>
+    <div class="white">
+      <div class="chakra"></div>
+    </div>
+    <div class="green"></div>
+  </div>
+
+  <div class="cards" style="margin-top:35px;">
+    <div class="card">
+      <h3>🟧 Saffron</h3>
+      <p>Represents courage, sacrifice and strength.</p>
+    </div>
+    <div class="card">
+      <h3>⬜ White</h3>
+      <p>Represents peace, truth and honesty.</p>
+    </div>
+    <div class="card">
+      <h3>🟩 Green</h3>
+      <p>Represents growth, fertility and prosperity.</p>
+    </div>
+    <div class="card">
+      <h3>🔵 Ashoka Chakra</h3>
+      <p>The navy blue wheel has 24 spokes and represents progress and dharma.</p>
+    </div>
+  </div>
+</section>
+
+<section id="map">
+  <h2 class="title">Indian Map Understanding</h2>
+
+  <div class="map-box">
+    <div class="india-map">🗺️</div>
+    <p>
+      India is located in South Asia. It has mountains in the north,
+      desert in the west, plains in the center, forests in the east,
+      and seas around the south.
+    </p>
+  </div>
+
+  <div class="cards" style="margin-top:30px;">
+    <div class="card">
+      <h3>North India</h3>
+      <p>Known for the Himalayas, cold climate, rivers and historical places.</p>
+    </div>
+    <div class="card">
+      <h3>South India</h3>
+      <p>Known for coastal areas, temples, technology cities and rich culture.</p>
+    </div>
+    <div class="card">
+      <h3>East India</h3>
+      <p>Known for forests, tea gardens, rivers and cultural diversity.</p>
+    </div>
+    <div class="card">
+      <h3>West India</h3>
+      <p>Known for deserts, business cities, beaches and forts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="symbols">
+  <h2 class="title">Important National Symbols</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>National Animal</h3>
+      <p>Royal Bengal Tiger</p>
+    </div>
+    <div class="card">
+      <h3>National Bird</h3>
+      <p>Indian Peacock</p>
+    </div>
+    <div class="card">
+      <h3>National Flower</h3>
+      <p>Lotus</p>
+    </div>
+    <div class="card">
+      <h3>National Emblem</h3>
+      <p>Lion Capital of Ashoka</p>
+    </div>
+  </div>
+</section>
+
+<section id="facts">
+  <h2 class="title">Basic to High-Level Facts</h2>
+
+  <div class="timeline">
+    <div>
+      <h3>Capital</h3>
+      <p>New Delhi is the capital of India.</p>
+    </div>
+    <div>
+      <h3>Largest Democracy</h3>
+      <p>India is one of the largest democracies in the world.</p>
+    </div>
+    <div>
+      <h3>Unity in Diversity</h3>
+      <p>India has many languages, religions, cultures and traditions.</p>
+    </div>
+    <div>
+      <h3>Geography</h3>
+      <p>India has mountains, rivers, plains, plateaus, deserts and coastal regions.</p>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-top:30px;">
+    <span class="badge">States</span>
+    <span class="badge">Union Territories</span>
+    <span class="badge">Rivers</span>
+    <span class="badge">Mountains</span>
+    <span class="badge">Culture</span>
+  </div>
+</section>
+
+<section id="quiz" class="quiz">
+  <h2 class="title">Quick Learning Quiz</h2>
+
+  <details>
+    <summary>What are the three colors of the Indian flag?</summary>
+    <p>Saffron, White and Green.</p>
+  </details>
+
+  <details>
+    <summary>What is in the center of the Indian flag?</summary>
+    <p>Ashoka Chakra.</p>
+  </details>
+
+  <details>
+    <summary>How many spokes are in Ashoka Chakra?</summary>
+    <p>24 spokes.</p>
+  </details>
+
+  <details>
+    <summary>What is the capital of India?</summary>
+    <p>New Delhi.</p>
+  </details>
+
+  <details>
+    <summary>What does the Indian map teach us?</summary>
+    <p>It teaches us about states, regions, rivers, mountains, borders and diversity.</p>
+  </details>
+</section>
+
+<footer>
+  <h3>🇮🇳 Proud to Learn About India</h3>
+  <p>Made with HTML & CSS | Educational Website</p>
+</footer>
+
+</body>
+</html>
